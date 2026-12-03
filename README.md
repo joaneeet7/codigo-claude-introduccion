@@ -11,7 +11,7 @@ Curso pensado para quienes empiezan desde cero con Claude. Aquí encontrarás el
 Cada carpeta se organiza por sección del curso y, dentro, por práctica:
 
 - `0-Materiales/<Sección>/<Práctica>/`: archivos que usarás en la práctica.
-- `1-Enunciados/<Sección>/Enunciado - <Práctica>.pdf`: los pasos y prompts de cada práctica.
+- `1-Enunciados/<Sección>/Enunciado - <Práctica>.html`: los pasos y prompts de cada práctica. Ábrelo en el navegador: cada prompt tiene un botón **Copiar** que lo copia tal cual, sin cortes de línea.
 
 ## Cómo usar este repositorio
 
